@@ -1,0 +1,134 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoulChart</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h1 class="logo">SoulChart</h1>
+
+      <div class="menu">
+        <p class="menu-title">MAIN</p>
+        <a class="active">Browse</a>
+        <a>Top Charts</a>
+        <a>Settings</a>
+      </div>
+
+      <div class="menu">
+        <p class="menu-title">Favorites</p>
+        <a>Musics</a>
+        <a>Artists</a>
+      </div>
+
+      <div class="playlist">
+        <p>Playlists +</p>
+        <span>- Playlist 1</span>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="left-top">
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        <input type="text" placeholder="Search Music..." />
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn">⟳</button>
+          <button class="login-btn">Login</button>
+        </div>
+      </header>
+
+    <!-- CONTENT PLAYER -->
+    <div class="container-fluid mt-3">
+      <div class="row">
+
+        <!-- KIRI (PLAYER) -->
+        <div class="col-md-9">
+
+          <div class="song-header">
+            <img src="E:\WebPro\download (7).jpg">
+            <h5>Believer - Imagine Dragons</h5>
+          </div>
+
+          <div class="image-player mt-3" width="500px">
+            <img src="E:\WebPro\download (7).jpg">
+          </div>
+
+        </div>
+
+        <!-- KANAN (NEXT UP) -->
+        <div class="col-md-3 next-up">
+          <h3>NEXT UP</h3>
+
+          <div class="next-item">
+            <img src="E:\WebPro\download (7).jpg">
+            <p>Djo - End of Beginning</p>
+          </div>
+
+          <div class="next-item">
+            <img src="E:\WebPro\download (7).jpg">
+            <p>The Lantis - Bunga Maaf</p>
+          </div>
+
+          <div class="next-item">
+            <img src="E:\WebPro\download (7).jpg">
+            <p>JUKE - Her</p>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- PLAYER BAWAH (SAMA) -->
+<footer class="player">
+
+  <!-- VOLUME -->
+  <div class="left">
+    <div class="volume-box">
+      <span>🔊</span>
+      <input type="range">
+    </div>
+  </div>
+
+  <!-- CONTROL -->
+  <div class="center">
+    <button>⏮</button>
+    <button class="play">▶</button>
+    <button>⏭</button>
+    <br>
+    <input type="range" class="progress">
+  </div>
+
+  <!-- LAGU -->
+  <div class="right">
+    <div class="now-playing">
+      <img src="E:\WebPro\download (7).jpg">
+      <div>
+        <p>Believer</p>
+        <span>Imagine Dragons</span>
+      </div>
+    </div>
+  </div>
+
+  </footer>
+</body>
+</html>
